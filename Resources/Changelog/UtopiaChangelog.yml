@@ -398,14 +398,6 @@ Entries:
           надо., type: Remove}
     time: '2026-11-21T23:53:08Z'
     id: 64
-  - author: (ваш сикей/никнейм в гитхабе)
-    changes:
-      - {message: Добавлено веселье!, type: Add}
-      - {message: Убрано веселье!, type: Remove}
-      - {message: Изменено веселье!, type: Tweak}
-      - {message: Исправлено веселье!, type: Fix}
-    time: '2026-08-15T13:07:13Z'
-    id: 65
   - author: Vepayn
     changes:
       - {message: 'Добавлены заготовки под КЗ, Контрабанда, Процедуры в Руководство!',
