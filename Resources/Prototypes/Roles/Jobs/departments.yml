@@ -68,7 +68,6 @@
   - MedicalIntern
   - Psychologist
   - Paramedic
-  - Geneticist # Utopia-Tweak : Roles
 
 - type: department
   id: Science
