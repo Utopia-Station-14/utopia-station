@@ -454,7 +454,7 @@
     - id: SolarPanelDamageVariationPass
     - id: SolarPanelEmptyVariationPass
     - id: BasicDecalDirtVariationPass
-    - id: BasicDecalGraffitiVariationPass
+    # - id: BasicDecalGraffitiVariationPass # Utopia-Tweak : Gamerules
     - id: BasicDecalBurnsVariationPass
       prob: 0.50
       orGroup: monospaceDecals
