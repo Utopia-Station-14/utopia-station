@@ -45,6 +45,7 @@
             #science (6-6)
             Scientist: [ 4, 4 ]
             ResearchAssistant: [ 2, 2 ]
+            Geneticist: [ 2, 2 ]
             #security (10-11)
             Warden: [ 1, 1 ]
             SecurityOfficer: [ 5, 5 ]

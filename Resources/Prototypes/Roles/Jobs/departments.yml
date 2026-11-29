@@ -78,6 +78,7 @@
   - ResearchDirector
   - Scientist
   - ResearchAssistant
+  - Geneticist # Utopia-Tweak : Roles
 
 - type: department
   id: Security
@@ -111,7 +112,7 @@
   - Musician
   - Reporter
   - ServiceWorker
-  - TramDriver
+  # - TramDriver # Utopia-Tweak : Roles
 
 - type: department
   id: Silicon
@@ -150,5 +151,5 @@
   roles:
   - Reporter
   - Psychologist
-  - TramDriver
+  # - TramDriver # Utopia-Tweak : Roles
   primary: false
