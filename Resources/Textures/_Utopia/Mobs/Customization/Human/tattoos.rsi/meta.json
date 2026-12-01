@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Sprited by discord:vepayn",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "chest_heart",
+            "directions": 4
+        },
+        {
+            "name": "chest_skull",
+            "directions": 4
+        }
+    ]
+}

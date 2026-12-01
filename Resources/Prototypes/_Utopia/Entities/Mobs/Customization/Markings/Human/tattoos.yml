@@ -1,13 +1,4 @@
 - type: marking
-  id: HumanNoseSchnozz
-  bodyPart: Snout
-  forcedColoring: true
-  groupWhitelist: [Human]
-  sprites:
-  - sprite: Mobs/Customization/human_noses.rsi
-    state: schnozz
-
-- type: marking
   id: UtopiaHumanTattooChestHeart
   bodyPart: Chest
   groupWhitelist: [Human]
@@ -19,3 +10,16 @@
   sprites:
   - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
     state: chest_heart
+
+- type: marking
+  id: UtopiaHumanTattooChestSkull
+  bodyPart: Chest
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: chest_skull
