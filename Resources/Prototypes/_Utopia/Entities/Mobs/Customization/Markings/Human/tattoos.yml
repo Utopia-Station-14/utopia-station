@@ -1,4 +1,20 @@
 - type: marking
+  id: UtopiaHumanTattooHeadFaceStar
+  bodyPart: Head
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: head_face_star
+
+- type: marking
+  id: UtopiaHumanTattooHeadBackStar
+  bodyPart: Head
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: head_back_star
+
+- type: marking
   id: UtopiaHumanTattooChestHeart
   bodyPart: Chest
   groupWhitelist: [Human]

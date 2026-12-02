@@ -8,6 +8,14 @@
     },
     "states": [
         {
+            "name": "head_face_star",
+            "directions": 4
+        },
+        {
+            "name": "head_back_star",
+            "directions": 4
+        },
+        {
             "name": "chest_heart",
             "directions": 4
         },
