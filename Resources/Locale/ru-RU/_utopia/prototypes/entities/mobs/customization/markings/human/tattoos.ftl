@@ -1,4 +1,12 @@
-marking-UtopiaHumanTattooChestHeart = Сердце (тату)
+marking-UtopiaHumanTattooChestHeart = Татуировка, спина (Сердце)
 marking-UtopiaHumanTattooChestHeart-chest_heart = Сердце
-marking-UtopiaHumanTattooChestSkull = Череп (тату)
+marking-UtopiaHumanTattooChestSkull = Татуировка, спина (Череп)
 marking-UtopiaHumanTattooChestSkull-chest_skull = Череп
+marking-UtopiaHumanTattooLArmLine = Татуировка (Линия)
+marking-UtopiaHumanTattooLArmLine-left_arm_line = Линия
+marking-UtopiaHumanTattooRArmLine = Татуировка (Линия)
+marking-UtopiaHumanTattooRArmLine-right_arm_line = Линия
+marking-UtopiaHumanTattooLLegLine = Татуировка (Линия)
+marking-UtopiaHumanTattooLLegLine-left_leg_line = Линия
+marking-UtopiaHumanTattooRLegLine = Татуировка (Линия)
+marking-UtopiaHumanTattooRLegLine-right_leg_line = Линия

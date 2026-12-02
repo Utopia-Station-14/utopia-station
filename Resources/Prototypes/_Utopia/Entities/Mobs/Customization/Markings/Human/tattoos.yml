@@ -2,11 +2,6 @@
   id: UtopiaHumanTattooChestHeart
   bodyPart: Chest
   groupWhitelist: [Human]
-  coloring:
-    default:
-      type:
-        !type:TattooColoring
-      fallbackColor: "#666666"
   sprites:
   - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
     state: chest_heart
@@ -15,11 +10,38 @@
   id: UtopiaHumanTattooChestSkull
   bodyPart: Chest
   groupWhitelist: [Human]
-  coloring:
-    default:
-      type:
-        !type:TattooColoring
-      fallbackColor: "#666666"
   sprites:
   - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
     state: chest_skull
+
+- type: marking
+  id: UtopiaHumanTattooLArmLine
+  bodyPart: LArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: left_arm_line
+
+- type: marking
+  id: UtopiaHumanTattooRArmLine
+  bodyPart: RArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: right_arm_line
+
+- type: marking
+  id: UtopiaHumanTattooLLegLine
+  bodyPart: LLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: left_leg_line
+
+- type: marking
+  id: UtopiaHumanTattooRLegLine
+  bodyPart: RLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/tattoos.rsi
+    state: right_leg_line

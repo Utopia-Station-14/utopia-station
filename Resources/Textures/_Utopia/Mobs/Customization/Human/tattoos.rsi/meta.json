@@ -14,6 +14,22 @@
         {
             "name": "chest_skull",
             "directions": 4
+        },
+        {
+            "name": "left_arm_line",
+            "directions": 4
+        },
+        {
+            "name": "right_arm_line",
+            "directions": 4
+        },
+        {
+            "name": "left_leg_line",
+            "directions": 4
+        },
+        {
+            "name": "right_leg_line",
+            "directions": 4
         }
     ]
 }
