@@ -1,0 +1,43 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Sprited by discord:vepayn",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "head_face_star",
+            "directions": 4
+        },
+        {
+            "name": "head_back_star",
+            "directions": 4
+        },
+        {
+            "name": "chest_heart",
+            "directions": 4
+        },
+        {
+            "name": "chest_skull",
+            "directions": 4
+        },
+        {
+            "name": "left_arm_line",
+            "directions": 4
+        },
+        {
+            "name": "right_arm_line",
+            "directions": 4
+        },
+        {
+            "name": "left_leg_line",
+            "directions": 4
+        },
+        {
+            "name": "right_leg_line",
+            "directions": 4
+        }
+    ]
+}

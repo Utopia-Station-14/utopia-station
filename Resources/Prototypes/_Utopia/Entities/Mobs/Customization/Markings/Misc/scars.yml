@@ -1,0 +1,15 @@
+- type: marking
+  id: UtopiaScarLArmBullets
+  bodyPart: LArm
+  groupWhitelist: [Human, Reptilian, Moth, Arachnid, Diona]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Misc/scars.rsi
+    state: left_arm_bullets
+
+- type: marking
+  id: UtopiaScarRArmBullets
+  bodyPart: RArm
+  groupWhitelist: [Human, Reptilian, Moth, Arachnid, Diona]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Misc/scars.rsi
+    state: right_arm_bullets

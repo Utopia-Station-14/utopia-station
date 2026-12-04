@@ -1,0 +1,15 @@
+- type: marking
+  id: UtopiaHumanFacialHairCossack
+  bodyPart: FacialHair
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/facial_hair.rsi
+    state: cossack
+
+- type: marking
+  id: UtopiaHumanFacialHairClaus
+  bodyPart: FacialHair
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _Utopia/Mobs/Customization/Human/facial_hair.rsi
+    state: claus
